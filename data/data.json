@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T09:59:34.093Z",
+ "updatedAt": "2027-01-02T10:59:34.570Z",
  "quotes": [
   {
    "id": "brent",
@@ -67,22 +67,6 @@
    "interval": "15m",
    "source": "snapshot",
    "points": [
-    [
-     1798452000,
-     88.68
-    ],
-    [
-     1798452900,
-     88.63
-    ],
-    [
-     1798453800,
-     88.65
-    ],
-    [
-     1798454700,
-     88.47
-    ],
     [
      1798455600,
      88.5
@@ -2104,6 +2088,17 @@
    ],
    "title": "Marktangst steigt: OVX +12,6 %",
    "body": "OVX bei 44,9 (Vortag 39,9). Händler rechnen mit deutlich größeren Ölpreis-Ausschlägen.",
+   "at": "2027-01-02T10:59:34.555Z"
+  },
+  {
+   "kind": "ovx",
+   "key": "ovx:up",
+   "priority": 3,
+   "tags": [
+    "warning"
+   ],
+   "title": "Marktangst steigt: OVX +12,6 %",
+   "body": "OVX bei 44,9 (Vortag 39,9). Händler rechnen mit deutlich größeren Ölpreis-Ausschlägen.",
    "at": "2027-01-01T22:56:00.708Z"
   },
   {
@@ -2131,6 +2126,331 @@
  ],
  "news": [
   {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "pubDate": "2027-01-02T10:58:36.000Z",
+   "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "- US-Israeli strikes hit major oil refinery in Iran's southwest: Iranian media Follow @insiderpaper",
+   "link": "https://t.me/insiderpaper/46827",
+   "source": "Insider Paper",
+   "pubDate": "2027-01-02T10:57:53.000Z",
+   "description": "- US-Israeli strikes hit major oil refinery in Iran's southwest: Iranian media Follow @insiderpaper",
+   "social": "telegram",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "US Suspends Security Support For Ships Crossing Strait Of Hormuz Amid Iran Conflict",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOERkNVhpZS16OWMtS2JXMlNqT08xdHN1OXhuTGhNdHZFWTdvaUs4Z0ZzYkl3MXFfek52dWZWODZSSjlSeEJhOVY2WVVTRk5UeVo1NkdqbFNOUWhqZ1VmbkpwMG9EaWRLMWVFbHp6WFg2TkUtUW1HY29KbWZiVDdvUWszNGpJdlhFRGhzV0w2Ql84aTZCTkZaZzZ4NFVvdWp0Wll0ZkxuZWI?oc=5",
+   "source": "Arise News",
+   "pubDate": "2027-01-02T10:56:40.000Z",
+   "description": "US Suspends Security Support For Ships Crossing Strait Of Hormuz Amid Iran Conflict&nbsp;&nbsp;Arise News",
+   "categories": [
+    "iran_israel",
+    "hormuz_redsea"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "source": "Reuters",
+   "pubDate": "2027-01-02T10:55:45.000Z",
+   "description": "US, Israel strike Iran in major escalation of 10-month-old war&nbsp;&nbsp;Reuters",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Why have the US and Israel launched fresh strikes on Iran?",
+   "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "pubDate": "2027-01-02T10:52:36.000Z",
+   "description": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to missile threats",
+   "categories": [
+    "iran_israel",
+    "opec"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "US and Israel attack Iran again: What we know so far",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5",
+   "source": "Al Jazeera",
+   "pubDate": "2027-01-02T10:52:30.000Z",
+   "description": "US and Israel attack Iran again: What we know so far&nbsp;&nbsp;Al Jazeera",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Air France halts Middle East flights following new Iran strikes",
+   "link": "https://bsky.app/profile/reuters.com/post/3n64jto32zl2o",
+   "source": "Reuters",
+   "pubDate": "2027-01-02T10:45:08.000Z",
+   "description": "Air France halts Middle East flights following new Iran strikes Air France halts Middle East flights following new Iran strikes All Air France flights to ​and from Dubai, Tel ‌Aviv and Beirut have been suspended for two ​days, the French airline ​said on Saturday, citing ⁠the security situation in ​",
+   "social": "bluesky",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Oil price spike feared as US-Iran conflict resumes",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEhMMklfVGVQSW8zVXA1aDNacU1SR2RzZkZGUHFSbF9PUnVTTU5LcXZLNHZoZlg5U0gybnQ0OGhiakJiNDJoaXkxOE9zWFE5RUxra3JxS3FVQ2RUYnl4ZVFtRjZnM1RaNHNSa2RJc3doeDY3YXFGTU5hR01sQ25NYldfUUhaYlVuaFdSYkd1cVQwTnk4cXB5X2Y2UHdVQUVwMUdUYg?oc=5",
+   "source": "Bangkok Post",
+   "pubDate": "2027-01-02T10:42:00.000Z",
+   "description": "Oil price spike feared as US-Iran conflict resumes&nbsp;&nbsp;Bangkok Post",
+   "categories": [
+    "iran_israel",
+    "market"
+   ],
+   "severity": "medium"
+  },
+  {
+   "title": "Lithuania EU Presidency Seeks 23rd Russia Sanctions, Tighter Visas",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVF9TYXRycWppUFdtM3JxOWhRZkdKYVVKUnE2M1d3Zm9nSDVWM1JaRGhuV09LSF9FaGhLR0ktcEsyOWp1NzY4VlBfTnFHdjJLVlg0ZHJPMUkwVkJSd1dvOW1MN21JUWlYOVJtNFI3NnJiQjNGV01pOTdlWTdEZnJ6SmZVdE9oTzBZQUhrRXRqb2RVN3dpNnEzMUp1cWV2LWNYQUx0U1ZsdnBpY05UOS1QM243akRYM2hobThNUlQzbw?oc=5",
+   "source": "ClashReport",
+   "pubDate": "2027-01-02T10:35:00.000Z",
+   "description": "Lithuania EU Presidency Seeks 23rd Russia Sanctions, Tighter Visas&nbsp;&nbsp;ClashReport",
+   "categories": [
+    "russia_ukraine",
+    "usa_policy"
+   ],
+   "severity": "medium"
+  },
+  {
+   "title": "President Aoun calls for national responsibility amid rising US-Israel confrontation with Iran.",
+   "link": "https://bsky.app/profile/aljazeera.com/post/3n64iyq75y42s",
+   "source": "Al Jazeera",
+   "pubDate": "2027-01-02T10:30:04.569Z",
+   "description": "President Aoun calls for national responsibility amid rising US-Israel confrontation with Iran. Lebanon president warns country cannot be drawn into new ‘confrontation' President Aoun calls for national responsibility amid rising US-Israel confrontation with Iran.",
+   "social": "bluesky",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "US suspends security support for Strait of Hormuz shipping after Iran strikes, oil flows at risk",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdWF5ZlVuX2tyWFdPalgwTXBDekhnUW56TWZ2ZmJEUTlYYkpqcl9CRmNvTXBlSUMtZjlxZG5aMWJmVDk2dG1xYVN1V3N4eW1sbWJSYm9WSjh1Zkh2NnptQ2R5d2l3RjdmVWp2VllrSlhiek93RDh2NWhMRzFqYkZadHdkWXhTSHF5R1U3SGxWSWwxRVJqS2xudlVHTUliQXN1MmhFVFJBb3pzRnVPRXFfZVN1YlVrdk1FVjZrdmVqS01FQ3pueU9yZ1BlN19FcE5nSUtLSm51bmU4TVg3anVKNjBtNGg1djjSAewBQVVfeXFMUDJpN1kyc0tBOGdwdk10U2FNTXVLZUZjX0I3cjFyMjRNVnBzWHdpWGw2YWpnMEQ1WTN5aUFsQXRNNUs2eUliRFVDWGV3aTZxOUk2Q25KNExXek9FZHJvaUtHUDVrVG9FUjAwc2ZGcWpFQURTSDl2dFItQndRSmtFNGNHZXFKTC1saVBWczhlNzhQRzV0NzYtUks2ZjhTQVl1VHBrUVJsY21HOUR4c1piaE5LZndqUHNyT0YxVE93NnpaSWpiTXZYbzVtdzFvbkVMeDNTQWNENjFDQ3JwbU9UWGxyLWRiUEN4TmZPSXg?oc=5",
+   "source": "Moneycontrol.com",
+   "pubDate": "2027-01-02T10:28:49.000Z",
+   "description": "US suspends security support for Strait of Hormuz shipping after Iran strikes, oil flows at risk&nbsp;&nbsp;Moneycontrol.com",
+   "categories": [
+    "iran_israel",
+    "hormuz_redsea"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "#Daily_Brief: #US suspends security support for ships crossing #Strait_of_Hormuz following renewed US-#Israel attacks on #Iran The suspension follows renewed US and Israeli airstrikes against Iran, which have intensified military tensions across the Persian Gulf and heightened risks to commercial shipping. Earlier today, Iran’s Islamic Revolutionary Guard Corps (IRGC) announced restrictions on oil tankers docking at terminals in the Persian Gulf and Gulf of Oman, effective from 5 p.m. Tehran time on 2 January. The UK Maritime Trade Operations (UKMTO), in an advisory issued on 2 January, reported significant military activity in the Strait of Hormuz and warned vessels of potential electronic interference affecting navigation and communications systems. It advised mariners to transit with caution. https://addisstandard.com/short-news/",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTE95LThLQ0h3UkUyRE5wOHlLWDFCS0RsM3ExS3FVUzRpRl9mVmoyRElSVkVuMTQwd2VHdHhuOTIwNDVJVE9JNXo0cVFYOVA0dklNckxrcmF2OE8tNWx1XzdTM1lvbjc2WTFGUnA3NVBNN3RGVExYZEFIWXkzS1FXUFZWUXhKYTFLR3J2U2dEVERQUFYzM0QtTmFNclhmRjFxM3U2WTFBREhyUElXeWV5YjBJdjNyWWdJZm9HcXhhS093R2NRNW1hYzY4eUM3dmFZM1BPNEduLVRZMTF2QkJZ?oc=5",
+   "source": "Facebook",
+   "pubDate": "2027-01-02T10:27:56.000Z",
+   "description": "#Daily_Brief: #US suspends security support for ships crossing #Strait_of_Hormuz following renewed US-#Israel attacks on #Iran The suspension follows renewed US and Israeli airstrikes against Iran, which have intensified military tensions across the Persian Gulf and heightened risks to commercial sh",
+   "categories": [
+    "iran_israel",
+    "hormuz_redsea"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Iran’s foreign minister Abbas Araghchi reportedly says Supreme Leader Mojtaba Khamenei is alive — The Guardian Follow @insiderpaper",
+   "link": "https://t.me/insiderpaper/46826",
+   "source": "Insider Paper",
+   "pubDate": "2027-01-02T10:23:24.000Z",
+   "description": "Iran’s foreign minister Abbas Araghchi reportedly says Supreme Leader Mojtaba Khamenei is alive — The Guardian Follow @insiderpaper",
+   "social": "telegram",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "medium"
+  },
+  {
+   "title": "United States and Israel Launch Massive Offensive Against Iran",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdU1Gcy1UbF9VN2xJalRfSEs0Vk5oQ1lydUk5NjhxVEh6akhXd1F5T012cU1LRnlsQWxRdWV6TE5rYk9WV09LbHBsVGNxWUpNZm9RclJadVR5MmhpUlB0bWY0aVU2VkkwR0lFUjg4S1BGLXAtcmdqallFRE80T290aUd1QXhpcUVWeTFuVHJLUjcxd19QeDRPU3F6MlZIRk1BdW1zZVNQRmxuZjRJVFJyck5TQXlfVXRZcVlhQjlPVmlsazg?oc=5",
+   "source": "Atalayar",
+   "pubDate": "2027-01-02T10:21:13.000Z",
+   "description": "United States and Israel Launch Massive Offensive Against Iran&nbsp;&nbsp;Atalayar",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "medium"
+  },
+  {
+   "title": "Airstrikes on Iran",
+   "link": "https://t.me/warmonitors/47360",
+   "source": "War Monitor",
+   "pubDate": "2027-01-02T10:19:24.000Z",
+   "description": "Airstrikes on Iran",
+   "social": "telegram",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "US and Israel attack Iran again: Everything we know",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOempTQTAyVUxmRUtLXzBfakVFb3gyallQWVkyYUNaTWl2VVhDc0MxUDNvM3F1RkFWb2UzdHF2RW9PS21WY0Vzd0hZNC1DZFUyTTlMbGJmVlo2VWp5RDVtbS1QbS1kMjV5VHJpTmZFRUVWVHItbThNaU9WbkZPSmtXLTZqckpuZ9IBiwFBVV95cUxPaE5NaERwY3BtMzd4NmlrNU13SDU4dDlkS0tzcXdzcVNwZThkcTRpUUV1ajRiMEtBSUdKQXpNTUdITlN6WFFyR0ZtZTJvaXRPOHpWb3ppWGtCMnJSVkZxRXYycVozTkVFV2Vlam01SHFYcTljcHFnZG0tZXRvQkZTMHhoY2labzNQWG5v?oc=5",
+   "source": "The New Arab",
+   "pubDate": "2027-01-02T10:16:50.000Z",
+   "description": "US and Israel attack Iran again: Everything we know&nbsp;&nbsp;The New Arab",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Iran war reignited with overnight strikes from US, Israel",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObnptTHp0SGxyLXRuS1puUDNBWElUNk03ZGFNcHdBaGduQlFJalhfRjBjci1GOTFSN3EwV0o1SG51MlhQa3A4d1JwaDJlWWZMSDZFUTBYWFVOaVl0QUdpWnZpMnRIazg5U0ZNeTEyal9jalNxaUxiWUJxNEJJY01yd29UcXkyZVZvUVZrStIBoAFBVV95cUxOYVlhS1Z3cHJVZG44Vi15cXdVVDdsZmJRWl9VM0xGUWhIWHdPbTkxNWFfVFlxMFdvM29TckxRMlJQUG9feDNhdklLa0w5ckN6RGdCVUJNandzOWE5SDVOUkpPNDFrZGVFQ3hsYXlGYVphRmkzbUhKUkxTa0Nya09VWEIzUjc5TmxuazRXcGZMZmd3SkFsVVdJYjJsRmRjNWZo?oc=5",
+   "source": "WFSB",
+   "pubDate": "2027-01-02T10:11:00.000Z",
+   "description": "Iran war reignited with overnight strikes from US, Israel&nbsp;&nbsp;WFSB",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Sybiha urges uninterrupted support for Ukraine, tougher sanctions against Russia after overnight attack",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5ZEZweUNtcTRhcFEtdlRhdUxWd1NDSEV5ZG94N054TkdQZGhURjVpcnJNVjFjVW01cnQ4SkFVM1NMT09qSDBKUVF4aWQ2eHV0cXpiX0RFejlIdUZQQWc2S0xn0gFnQVVfeXFMTS1zaG5pOEllc0J6TUxzcnF5TDRYUG1SSF9ZN1hDZDYwOUhkUFhSVnVMRGp5QXNQQkRwb0JRN3M2UkFzY2NZdmlvVzRtZ0lzRFZFdjJqblVrYURzYV8weXpselJVZkY2TQ?oc=5",
+   "source": "Interfax-Ukraine",
+   "pubDate": "2027-01-02T10:09:23.000Z",
+   "description": "Sybiha urges uninterrupted support for Ukraine, tougher sanctions against Russia after overnight attack&nbsp;&nbsp;Interfax-Ukraine",
+   "categories": [
+    "russia_ukraine",
+    "usa_policy"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "US-Israeli strikes on Iran spark global oil price concerns",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTBPdlRrTnpGa0o1OFhPV2hQSkhFMnNzRGtGejBEYl92ZGo5WDhFdzd3SXpKOGs2WXkxN2FEZmpTY1Y2cG5Pa3F0dUdFLTBRSjU1X3hNNHBPd2FkcTJqam5vVFJtT0FtU1BQR2ktODh5RW5EOTVYRi1FR19mU3F5QzFxM1VDclZmaFJyUWhEWXFadWpkalg4NA?oc=5",
+   "source": "SABC News",
+   "pubDate": "2027-01-02T10:06:52.000Z",
+   "description": "US-Israeli strikes on Iran spark global oil price concerns&nbsp;&nbsp;SABC News",
+   "categories": [
+    "iran_israel",
+    "market"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Israel assesses Iran's supreme leader Mojtaba Khamenei was killed in strike",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOYi1YQVZIVkw3RWk0ZEVFS0pEV0dTdmV4a3hILXNuV0REeUFLUmplTlZ1akxrUk5SRERkUU04V3NhV2NBdlhpSEk4M29lalNBYWt3Z2J3Sm9CdlR2amM5ejhKZnJKakstdDBEaVVkQW4xZ2RGRVB2dzFpOUZBMEl4V0ZLOGZGcmdIeGdSRkFvWFhrYXRvUG5SNzhVbElkZEQxMzMxcHZwdlZCbTVmNWxlYjNyckR1NmxMb2FvdEk4WUdXWG5FdzRtOXhtNUE3bjVHb25KUmNYZnNEZzIzUTh4UldFd3J4a1ZLTFh2QXdzQ3hsSWI0dEtGYjl0elRuTzhyNXM3bHIzUXJMZ1Zmdlczemx0dw?oc=5",
+   "source": "Haaretz",
+   "pubDate": "2027-01-02T10:05:00.000Z",
+   "description": "Israel assesses Iran's supreme leader Mojtaba Khamenei was killed in strike&nbsp;&nbsp;Haaretz",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczVGUFdoeFRvS3JzY2UxYklZVXhkWDh1STRiekxYOGtGQzJBT09rTUh6UkFORFczajUweDRkM25xQU9XbWEyRVo0T3FFYVVmS1FCcHZvVEVkV241SEFnVkk3bHF0cG9rUlY4NlVuOXpqX01TNjJVbUtZLXIzVkcxOUNQdkdpYUl0VzJreFJac2k5UDVt?oc=5",
+   "source": "AFP.com",
+   "pubDate": "2027-01-02T10:03:22.000Z",
+   "description": "Middle East war reignites with major US, Israeli strikes, Iran retaliation&nbsp;&nbsp;AFP.com",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "US Crude Oil Price Surges as Iran Strikes Escalate; NASDAQ 100 Faces Potential 10,000-Point Correction",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMXdhWTRYa3NQbEtRTml4TTJWT2VibDMzLU56aWJaZEI1dmd1Yy1wWGxzZEQ1cVBQTUROTG1QUURINzY3MjNPYTZJcktNem5XdEl5Mlpodnl0bHJudEZ1dEpoSjFvZG00bG5ocHVKWkw4NVE3T0tFTUlnWVNfdVFqZVRlLXZ1Z0xldVVxX3JZRFVMSHNJQkxGUXZ1d0V2a0FwSmRzbFlYVWFnd2QyRm1mZm43S3RlV1ZUU0hvcDE0cEp0eDBLeTNNcnFtMmFuZFk?oc=5",
+   "source": "Brave New Coin",
+   "pubDate": "2027-01-02T10:02:36.000Z",
+   "description": "US Crude Oil Price Surges as Iran Strikes Escalate; NASDAQ 100 Faces Potential 10,000-Point Correction&nbsp;&nbsp;Brave New Coin",
+   "categories": [
+    "iran_israel",
+    "market"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1NZzVtS1o4UUpUejRjeUt4WWo3NkF1MlBLY0NVMTZwZW1FMU0tR2pHNkpfQUJZVXNKLVZfQWsteEF5azJ2eHppOWFLQlFCYjFSTWYxU3FJdjZQUW5uSmhWUklTSHo2M2FTY1JBVnZhN0JXMFZBYkZLcTZGV1htTV9PNS1oY1FQdms0a21uN3BNZGVlWUYzNUs0X2NIVGxKQnFLaWQwdExra0ktYXlkdjZocVRsYXh3QTZDb3REd3VLNGFiWWV6amRlUW1SZ2NTS0Rz?oc=5",
+   "source": "Reuters",
+   "pubDate": "2027-01-02T10:01:09.000Z",
+   "description": "Belgium voices concern over renewed US-Israel-Iran hostilities, urges diplomacy&nbsp;&nbsp;Reuters",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "medium"
+  },
+  {
+   "title": "As US, Israel resume strikes on Iran, what happens next?",
+   "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+   "source": "Al Jazeera",
+   "pubDate": "2027-01-02T10:00:45.000Z",
+   "description": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+   "link": "https://bsky.app/profile/aljazeera.com/post/3n64hd3wq6g2m",
+   "source": "Al Jazeera",
+   "pubDate": "2027-01-02T10:00:04.896Z",
+   "description": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries. Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+   "social": "bluesky",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "At Least 18 Palestinians Killed in Israeli Attacks Across Gaza as Iran Reports Tanker Fires Near Strait of Hormuz",
+   "link": "https://www.latintimes.com/gaza-deaths-iran-tanker-fires-hormuz-talks-603824",
+   "source": "latintimes.com",
+   "pubDate": "2027-01-02T10:00:00Z",
+   "description": "",
+   "categories": [
+    "iran_israel",
+    "hormuz_redsea"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "What we know: Khamenei's fate unknown as US and Israel resume war on Iran",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rNVFTLVJZdndHMEFTY1poQ2NQR3l3NDZpblVlZDZmSUk5QVh3WlZJNy10N1g3bTduUzVkTHlKNXhkbjhzZVNCMkM5c1FDTFZubHc?oc=5",
+   "source": "Iran International",
+   "pubDate": "2027-01-02T09:59:31.000Z",
+   "description": "What we know: Khamenei's fate unknown as US and Israel resume war on Iran&nbsp;&nbsp;Iran International",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Saudi-Led Coalition Destroys Houthi Bomb Boat in Red Sea",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNzNWM1JDdGhZd2stSUFDTlJxSGZZX0FnLUNkNW9TdmlkT0RoUHdXSXFienZWbFd3Tkl6d0pFcWstZ09maWp4X3FtQUd0V2d4a1o1OWw2ZS1zU1FQZWNGTFFWMTd6T3VRWFVWejRXckJXdmg1MFhNX01PVlVSTDE4VS1WT1VyUUswNVVoSFAtVQ?oc=5",
+   "source": "MenaFN",
+   "pubDate": "2027-01-02T09:57:34.000Z",
+   "description": "Saudi-Led Coalition Destroys Houthi Bomb Boat in Red Sea&nbsp;&nbsp;MenaFN",
+   "categories": [
+    "hormuz_redsea",
+    "opec"
+   ],
+   "severity": "medium"
+  },
+  {
    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "source": "BBC",
@@ -2138,6 +2458,17 @@
    "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
    "categories": [
     "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "The US military suspends security assistance to ships transiting the Strait of Hormuz and warns of maritime navigation risks.",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BVUNFVVI2UG1ZNDNyeWVYSGlCdzMyQVdscG9hTU9pSk54MkozdEVacVY5LXUyVWc3ZFdwbnRnMHZJdGJkSjhQRDFtOFBLNW5q?oc=5",
+   "source": "شبكة يافا الإخبارية",
+   "pubDate": "2027-01-02T09:56:48.000Z",
+   "description": "The US military suspends security assistance to ships transiting the Strait of Hormuz and warns of maritime navigation risks.&nbsp;&nbsp;شبكة يافا الإخبارية",
+   "categories": [
+    "hormuz_redsea"
    ],
    "severity": "high"
   },
@@ -2154,22 +2485,11 @@
    "severity": "high"
   },
   {
-   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "source": "Reuters",
-   "pubDate": "2027-01-02T09:54:46.000Z",
-   "description": "US, Israel strike Iran in major escalation of 10-month-old war&nbsp;&nbsp;Reuters",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Daily_Brief: #US suspends security support for ships crossing Strait of Hormuz following renewed US-Israel attacks on Iran",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lZHRVSkFmVkxpejI2SnNnbGkyUXBVT3V1VDZuQ3Z1NVdBRVk2SklkcjZrS3FCQ2k0U2FvSUNnTE04d21VSnU2cEZSWktNM25XZGc?oc=5",
-   "source": "Addis Standard",
-   "pubDate": "2027-01-02T09:54:23.000Z",
-   "description": "Daily_Brief: #US suspends security support for ships crossing Strait of Hormuz following renewed US-Israel attacks on Iran&nbsp;&nbsp;Addis Standard",
+   "title": "U.S. Military Suspends Security Support for Ships in Strait of Hormuz Shortly After Resuming Airstrikes on Iran",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5YjVOYlNRZk5NSUxuN0d1VTZ6UWpjSlVMTS00cTIyQnZROVphaElHd280cU9FazZYUHJZa0FFcUVudVFXOENYOEpZVkZzdFZaNlNnV1RIUzN1QlBUZmpQdXB5Nnc?oc=5",
+   "source": "아시아경제",
+   "pubDate": "2027-01-02T09:54:28.000Z",
+   "description": "U.S. Military Suspends Security Support for Ships in Strait of Hormuz Shortly After Resuming Airstrikes on Iran&nbsp;&nbsp;아시아경제",
    "categories": [
     "iran_israel",
     "hormuz_redsea"
@@ -2186,6 +2506,40 @@
     "hormuz_redsea"
    ],
    "severity": "high"
+  },
+  {
+   "title": "Latest developments: US and Israel strike Iran",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHJGYzBLUGY4NXdVc3pSV0NLVkdIWHZTVTFHaTlURFRpckE1cU9wbE9qc3VHX2ZOQjFPVEpyTWpSeGhtb2UyeUxEajZ6NEptREdfXzFYTFJvNUx1aDJUaHQ2SUJXbjVURTZwVmFQeUs5dFE1c3lUdjF2Z3FfRDJpLXIxc0x2UWhrSUpuR1ZENEtqdw?oc=5",
+   "source": "Naharnet",
+   "pubDate": "2027-01-02T09:46:00.000Z",
+   "description": "Latest developments: US and Israel strike Iran&nbsp;&nbsp;Naharnet",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "What sites have been targeted by the U.S., Israel and Iran?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM09QTFd6NkRLSk1xQWM2ek1fQi1SM2dhWnFsdUpxT0xlNlFzbWo0TlB1dERwUGUxdVJTOUEzcEtnY0pqQWpPdGtidUtXakdCbkNpbDI1aUJqdnZvOWhSQkhzeXBSdEFuNjdWVjdYQ0MtdlEtZlJSQVltcUM2VTlWUXotWmlXdU5idU1CNkQ4aEF6VGNwWUE?oc=5",
+   "source": "The New York Times",
+   "pubDate": "2027-01-02T09:45:02.000Z",
+   "description": "What sites have been targeted by the U.S., Israel and Iran?&nbsp;&nbsp;The New York Times",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "medium"
+  },
+  {
+   "title": "Iran Bans Oil Tankers From Gulf Oil Ports",
+   "link": "https://www.riotimesonline.com/iran-bans-oil-tankers-gulf-oil-ports-revolutionary-guard/",
+   "source": "riotimesonline.com",
+   "pubDate": "2027-01-02T09:45:00Z",
+   "description": "",
+   "categories": [
+    "iran_israel",
+    "hormuz_redsea"
+   ],
+   "severity": "medium"
   },
   {
    "title": "Developing | China condemns US-Israel strikes on Iran as Middle East air and oil traffic stall",
@@ -2206,6 +2560,18 @@
    "description": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
    "categories": [
     "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Oil Prices Set to Rise After Renewed U.S.-Israeli Strikes on Iran",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUlpN2VDd0doOXl4dG81VjI3RjN4emZ1bWI0NDZqTFlsUFRXQzdhNjF3NUFKVDF0Q1duUzZJYS0yaVdHSXVHZWt6cUxtY0dYMHJiNmx0dE91UGo0YlZHcnNDYUZGUUd1QVFYUjFsTzQtOTM5Zm9TREFVQ3ZBME4tT3Zkb3NaR1BHNVgzbDdMTGxHSExZZnFOWHBQX3IydHJqdFFEeTlOdTB2OVJ2d1RtWVdnUTdPYjN3VkRz?oc=5",
+   "source": "ClashReport",
+   "pubDate": "2027-01-02T09:43:00.000Z",
+   "description": "Oil Prices Set to Rise After Renewed U.S.-Israeli Strikes on Iran&nbsp;&nbsp;ClashReport",
+   "categories": [
+    "iran_israel",
+    "market"
    ],
    "severity": "high"
   },
@@ -2255,17 +2621,6 @@
     "market"
    ],
    "severity": "low"
-  },
-  {
-   "title": "What we know about US and Israel's latest strikes on Iran",
-   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "pubDate": "2027-01-02T09:33:32.000Z",
-   "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
   },
   {
    "title": "No basis for 30-dollar international oil price forecast... supply glut is a variable",
@@ -2356,17 +2711,6 @@
    "pubDate": "2027-01-02T09:19:14.000Z",
    "description": "- China 'condemns' US-Israeli strikes on Iran: foreign ministry Follow @insiderpaper",
    "social": "telegram",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "IDF warns Hezbollah not to join renewed war as Iran targets Israel, Gulf states",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcWZxcnM0Q0pnaHRXZk1sQnFXbWJUSl9YRW5JWHR0Ny1jWE9waExBdHNWaFVQVGN6UUh6MndadHpYWTdCOHVpTUpTZ1lLVkRzTzRway1lWGx1WkZCc1BueFZvQ1BFUDVLZUVhcVZHbVhhbVdkV0FZVjM5S3BELXI0NmItOHlOZEdzb0JYYnhJVEZzV3RJbmlYdUF3RmRWV3lwcXUzM0hYdkhEaXN1YktKblo1TzFucWZxbGJWclNnNGROb2JYUC1YOERXcjhsck1wRGVuci02OFBZUmJvdVA1ZzJsYWVjc2VSYzJYM0R3eEdIOXNSazVoZ3dCaUw0M2xJQ2xpaWFUR2I0NmFaVkNDN0dPUm5RUQ?oc=5",
-   "source": "Haaretz",
-   "pubDate": "2027-01-02T09:17:00.000Z",
-   "description": "IDF warns Hezbollah not to join renewed war as Iran targets Israel, Gulf states&nbsp;&nbsp;Haaretz",
    "categories": [
     "iran_israel"
    ],
@@ -2487,6 +2831,17 @@
    "severity": "medium"
   },
   {
+   "title": "US - Iran War : India Issues Advisory for Indians In Israel ; Urges Caution , Warns Against Non - Essential Travel",
+   "link": "https://www.oneindia.com/india/us-iran-war-india-issues-advisory-for-indians-in-israel-urges-caution-warns-against-non-essential-8306391.html",
+   "source": "oneindia.com",
+   "pubDate": "2027-01-02T09:00:00Z",
+   "description": "",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
    "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
    "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
    "source": "Al Jazeera",
@@ -2494,6 +2849,28 @@
    "description": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.",
    "categories": [
     "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Democratic Party Says Cheonghae Unit Protects Merchant Ships, Not Deployed to Strait of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOERpQWpsRWpwbHF0RUFVR25adnpxczB0ZXZjZVdPY0V2UC00YnFneFVpd1RYdFYyN1dENmR1YzAzQVNheEExMGZTSDNaall0NVRBRC1UNFVLd2phcW9tSHdRSm0wR0hWdU9XZnc0VF9wb2tIUThndUpzT0lISWdNRXlnMDFVTEtj?oc=5",
+   "source": "조선일보",
+   "pubDate": "2027-01-02T08:57:39.000Z",
+   "description": "Democratic Party Says Cheonghae Unit Protects Merchant Ships, Not Deployed to Strait of Hormuz&nbsp;&nbsp;조선일보",
+   "categories": [
+    "hormuz_redsea"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "2 Indian Seafarers Among 3 Missing After Supertanker Struck Near Strait Of Hormuz",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9taG1hWXVWZ1J6TF9BS29RYzFLM3duTmhWaEo4YU42U2RESWVZVVJ2SV80ZUJOZVV2dk1yNG11U0pyLU52ZHZ2dVNrNDJBdUlHWVJ6UXo1Z2dHWEdMeVUyeG5jalJJbTdsbGpsRGFjTFlzSkJ5NWtSOVJn?oc=5",
+   "source": "Marine Insight",
+   "pubDate": "2027-01-02T08:56:31.000Z",
+   "description": "2 Indian Seafarers Among 3 Missing After Supertanker Struck Near Strait Of Hormuz&nbsp;&nbsp;Marine Insight",
+   "categories": [
+    "hormuz_redsea"
    ],
    "severity": "high"
   },
@@ -2696,6 +3073,17 @@
    "severity": "high"
   },
   {
+   "title": "Press Releases: Live Updates Iran-Israel War 2027: January 2",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3NzYThIdm1Rd1p1bjRjMHFObEEzTWJuREsza04xUHAza3R0cHhUaXYtRnlNMlJ0aTB3UldPWXg1d0NOb2lOX3lpQldhMFdQRi1YUmRIUW5TVnRGNzVyYnBMSnByM2V3Wkl3ZVRjZ3N6N1pxVzFMTXBjTlFJV2FsYkVuMDFHSW8xMkxzdFFWeXdkTlh4cGMtYjljRm1rRlNQUWNXd0lIZ2xoQ2Q5NjJaaTB0bGFjWXVRb3pwODVtc3JubVlmUjFabmN2TGQ?oc=5",
+   "source": "את\"צ",
+   "pubDate": "2027-01-02T08:41:20.000Z",
+   "description": "Press Releases: Live Updates Iran-Israel War 2027: January 2&nbsp;&nbsp;את\"צ",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
    "title": "Israeli military: More than 200 aircraft attacked hundreds of military targets across Iran",
    "link": "https://t.me/warmonitors/47355",
    "source": "War Monitor",
@@ -2806,6 +3194,17 @@
    "source": "Anadolu Ajansı",
    "pubDate": "2027-01-02T08:27:25.000Z",
    "description": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded&nbsp;&nbsp;Anadolu Ajansı",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+   "source": "AP News",
+   "pubDate": "2027-01-02T08:26:00.000Z",
+   "description": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew&nbsp;&nbsp;AP News",
    "categories": [
     "iran_israel"
    ],
@@ -3499,7 +3898,7 @@
    "title": "U.S. and Israel launch major strikes against Iran",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SnR1TmdTejVnbFhselpxeGVaa1FlTC1EWUNoa3drd1Bac2hNcm5kdjJHVDJncGVKMTdiNndlWktteTM0TG0wOHdpbHdZQTA2N2Q0bl9XWlRUNkNnWkFZSFlQamNIMFNOSkhtbm1B?oc=5",
    "source": "Axios",
-   "pubDate": "2027-01-02T06:56:31.000Z",
+   "pubDate": "2027-01-02T06:56:39.000Z",
    "description": "U.S. and Israel launch major strikes against Iran&nbsp;&nbsp;Axios",
    "categories": [
     "iran_israel"
@@ -3524,6 +3923,17 @@
    "source": "BBC",
    "pubDate": "2027-01-02T06:53:12.000Z",
    "description": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "IDF warns Hezbollah not to join renewed war as Iran targets Israel, Gulf states",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcWZxcnM0Q0pnaHRXZk1sQnFXbWJUSl9YRW5JWHR0Ny1jWE9waExBdHNWaFVQVGN6UUh6MndadHpYWTdCOHVpTUpTZ1lLVkRzTzRway1lWGx1WkZCc1BueFZvQ1BFUDVLZUVhcVZHbVhhbVdkV0FZVjM5S3BELXI0NmItOHlOZEdzb0JYYnhJVEZzV3RJbmlYdUF3RmRWV3lwcXUzM0hYdkhEaXN1YktKblo1TzFucWZxbGJWclNnNGROb2JYUC1YOERXcjhsck1wRGVuci02OFBZUmJvdVA1ZzJsYWVjc2VSYzJYM0R3eEdIOXNSazVoZ3dCaUw0M2xJQ2xpaWFUR2I0NmFaVkNDN0dPUm5RUQ?oc=5",
+   "source": "Haaretz",
+   "pubDate": "2027-01-02T06:52:00.000Z",
+   "description": "IDF warns Hezbollah not to join renewed war as Iran targets Israel, Gulf states&nbsp;&nbsp;Haaretz",
    "categories": [
     "iran_israel"
    ],
@@ -3562,6 +3972,17 @@
    "description": "",
    "categories": [
     "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "Can Indian sailors refuse to cross the Strait of Hormuz ? The rules on war pay and compensation",
+   "link": "https://www.moneycontrol.com/world/can-indian-sailors-refuse-to-cross-the-strait-of-hormuz-the-rules-on-war-pay-and-compensation-article-14115272.html",
+   "source": "moneycontrol.com",
+   "pubDate": "2027-01-02T06:45:00Z",
+   "description": "",
+   "categories": [
+    "hormuz_redsea"
    ],
    "severity": "high"
   },
@@ -3636,22 +4057,22 @@
    "severity": "high"
   },
   {
-   "title": "Israel on high alert after waves of Iranian missile attacks",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWVdaSGFPc3hGYmx0VnBNcFEzcXVkampfZVlBdU5hemJpQ0dWY2tjVWNyVWNVQVJzd2FsLXpxNmpYc0tna1BZdnItSjNxajNLNUhILXBqV0dVcVZOal82UEJUdDRZYkYxMnBxVDE2aDBjd20zVVhYdjBlTlhyWmEtTktFVHFQQlh5SDRXZTgwX2hMOEszZFBwR0lCZGlyQUZHZnZrS0QxVkhkSVFBSDNWQW5VdlJKWkI3R0ZEV2VFaDFLUzRsdXJJUw?oc=5",
-   "source": "CNN",
+   "title": "IDF confirms Khamenei targeted as Iranian missile debris injures two in Jerusalem",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTlVDWUw2TWd6QWdSYTJyOHBxYVpwbHFLdHRiMEYzRG0zT0RGMkUtOHpKLU5SU2c1YWR0NHRYZlc4bUJVMjMxV2VzRWN2amU3Q0s0Q013?oc=5",
+   "source": "Ynetnews",
    "pubDate": "2027-01-02T06:40:00.000Z",
-   "description": "Israel on high alert after waves of Iranian missile attacks&nbsp;&nbsp;CNN",
+   "description": "IDF confirms Khamenei targeted as Iranian missile debris injures two in Jerusalem&nbsp;&nbsp;Ynetnews",
    "categories": [
     "iran_israel"
    ],
    "severity": "high"
   },
   {
-   "title": "IDF confirms Khamenei targeted as Iranian missile debris injures two in Jerusalem",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zTlVDWUw2TWd6QWdSYTJyOHBxYVpwbHFLdHRiMEYzRG0zT0RGMkUtOHpKLU5SU2c1YWR0NHRYZlc4bUJVMjMxV2VzRWN2amU3Q0s0Q013?oc=5",
-   "source": "Ynetnews",
+   "title": "Israel on high alert after waves of Iranian missile attacks",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWVdaSGFPc3hGYmx0VnBNcFEzcXVkampfZVlBdU5hemJpQ0dWY2tjVWNyVWNVQVJzd2FsLXpxNmpYc0tna1BZdnItSjNxajNLNUhILXBqV0dVcVZOal82UEJUdDRZYkYxMnBxVDE2aDBjd20zVVhYdjBlTlhyWmEtTktFVHFQQlh5SDRXZTgwX2hMOEszZFBwR0lCZGlyQUZHZnZrS0QxVkhkSVFBSDNWQW5VdlJKWkI3R0ZEV2VFaDFLUzRsdXJJUw?oc=5",
+   "source": "CNN",
    "pubDate": "2027-01-02T06:40:00.000Z",
-   "description": "IDF confirms Khamenei targeted as Iranian missile debris injures two in Jerusalem&nbsp;&nbsp;Ynetnews",
+   "description": "Israel on high alert after waves of Iranian missile attacks&nbsp;&nbsp;CNN",
    "categories": [
     "iran_israel"
    ],
@@ -3665,18 +4086,6 @@
    "description": "Mossad urges Iranians to make contact as missile debris injures two in Jerusalem&nbsp;&nbsp;Ynetnews",
    "categories": [
     "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VVkVqUHVLYXVsZmtESllDLU80MlRuOGxHelR2RkdxRlVIZDNTZTZBem84dFc2d0xKMlRPZWw3NlhIWkdGTGNjNHh3RU1iNUJpakFHNUYzZDJXNzhsT1JDWGFsWkllSUxwNDFSWlhfWFk4aWZxUUFVM0l1R1ZRS0k?oc=5",
-   "source": "The New York Times",
-   "pubDate": "2027-01-02T06:35:55.000Z",
-   "description": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers&nbsp;&nbsp;The New York Times",
-   "categories": [
-    "iran_israel",
-    "hormuz_redsea"
    ],
    "severity": "high"
   },
@@ -3715,22 +4124,11 @@
    "severity": "high"
   },
   {
-   "title": "Can Indian sailors refuse to cross the Strait of Hormuz? The rules on war pay and compensation",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOME9RZjAyel83T2k2U1N2RHdBbldWX0Q4bUVrcHN2ZktDQmo2Rndmc013WXRZWFAwc0lTV0tTT2lub1JzNGp0RW5Bd2NXX193NDVKc09wX2tGYnRnWTB0TnQ4MlBKRlZqUlZIcDlkMlhpT2Q3NkNyUXFscDhFZzA0R1RiR2FHYmdHRmdJcnoyNms4LUZLYnVKVTgwbXdjOWNTaXgxQURxOUt4NDBkbTJLVmowazZFOUw1bkd3WEZzRTI0a2dXc25mbmZCUmpXb1VTMjZEYjBUeUphREhsalFOME1YbULSAeoBQVVfeXFMUDIxVGZ4bEFSM2plTHNvUGwyQThlaGE1UXZUZ2M0bHJoOW85Nk45UHpqMTMzQXVzTkxOeTJwQzlmdWYzX254dDlwYUxRekZqelZ2djNCYWg2ZTBvWXVfQ0VQWFUwUDdlMlNDY2JEaEJfMEVKdlhrdkFSQWMzYlN0blJxbllBZjdOQjdQbjJmTVFwei1jY0s4TVN3cjMtYWItLVNhNXNxYnVrR05ubGxYSUFWQTd2M055cjRQSi1MZmU4SmZNUl8tdllEbmhxNzJPZ0RBQ2hsM1R1aGJwZ3pqTjUxVGZsT2hvTE5n?oc=5",
-   "source": "Moneycontrol.com",
-   "pubDate": "2027-01-02T06:19:48.000Z",
-   "description": "Can Indian sailors refuse to cross the Strait of Hormuz? The rules on war pay and compensation&nbsp;&nbsp;Moneycontrol.com",
-   "categories": [
-    "hormuz_redsea"
-   ],
-   "severity": "high"
-  },
-  {
    "title": "Iran Says Will Target Gulf Oil Terminals If Ships Dock After 5pm",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUxXbnE3LXB1WkRaYkRSbHZFaHA5WndaV2ItZzN5NW1TdDlVbmdoSE1FS3hqTVl6cnFtSmJrUzNjX1hNdE11Nm1vVGEwV28yQ1JhT1ZCbk82MU1Td2w4aXZFb3B5SVotcHdpdzJMTDIxVXFNTWZBeE11U2ltQVVUMWxHdU5DVGlIaW9aWTBvZS03T3ZaSzNhUDJBdTZTbC13ZUd3dkJrTzZ1Nk4xV01UeGxEamY?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "pubDate": "2027-01-02T06:18:00.000Z",
-   "description": "Iran Says Will Target Gulf Oil Terminals If Ships Dock After 5pm&nbsp;&nbsp;Bloomberg",
+   "description": "Iran Says Will Target Gulf Oil Terminals If Ships Dock After 5pm&nbsp;&nbsp;Bloomberg.com",
    "categories": [
     "iran_israel"
    ],
@@ -3767,17 +4165,6 @@
    "description": "",
    "categories": [
     "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Democratic Party Says Cheonghae Unit Protects Merchant Ships, Not Deployed to Strait of Hormuz",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOERpQWpsRWpwbHF0RUFVR25adnpxczB0ZXZjZVdPY0V2UC00YnFneFVpd1RYdFYyN1dENmR1YzAzQVNheEExMGZTSDNaall0NVRBRC1UNFVLd2phcW9tSHdRSm0wR0hWdU9XZnc0VF9wb2tIUThndUpzT0lISWdNRXlnMDFVTEtj?oc=5",
-   "source": "조선일보",
-   "pubDate": "2027-01-02T06:08:06.000Z",
-   "description": "Democratic Party Says Cheonghae Unit Protects Merchant Ships, Not Deployed to Strait of Hormuz&nbsp;&nbsp;조선일보",
-   "categories": [
-    "hormuz_redsea"
    ],
    "severity": "high"
   },
@@ -3850,17 +4237,6 @@
    "severity": "high"
   },
   {
-   "title": "US , Israel launch Iran airstrikes in major escalation of conflict",
-   "link": "https://asia.nikkei.com/spotlight/iran-tensions/iran-war/us-israel-launch-iran-airstrikes-in-major-escalation-of-conflict",
-   "source": "asia.nikkei.com",
-   "pubDate": "2027-01-02T06:00:00Z",
-   "description": "",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
    "title": "Trump warns Iranian strikes not finished amid Burnham appeal for restraint",
    "link": "https://www.swindonadvertiser.co.uk/news/national/26860073.trump-warns-iranian-strikes-not-finished-amid-burnhams-appeal-restraint/",
    "source": "swindonadvertiser.co.uk",
@@ -3881,6 +4257,17 @@
     "iran_israel"
    ],
    "severity": "high"
+  },
+  {
+   "title": "The Latest : US and Israel have launched joint campaign against Iran",
+   "link": "https://www.wboc.com/news/international/the-latest-us-and-israel-have-launched-joint-campaign-against-iran/article_75356131-3025-5939-9fcb-1ad272ba2d2b.html",
+   "source": "wboc.com",
+   "pubDate": "2027-01-02T06:00:00Z",
+   "description": "",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "medium"
   },
   {
    "title": "US and Israel launch strikes on Iran as conflict reignites",
@@ -3916,28 +4303,6 @@
    "severity": "high"
   },
   {
-   "title": "The Latest: US and Israel have launched joint campaign against Iran",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOHdIaGNhQ050ZWI4LTdVYTV1b0ZzWjI1dUxPWUdXMnlRQUp4ZmNQdVFGMmVQT2t3V1pEc2dnNFZQY2xQY3ZCMms5THNhSlRFS2ZmdktRemJXQnl6cnpBclJkZVBiRVlFdXpJRjJuVVdXaXdpR2themU4TXAzWVpicVBGc3M1N2dacW1BdDVjZEZrQ2g0Z0Y2WHphR3pqRGpaRmhvRw?oc=5",
-   "source": "WRAL",
-   "pubDate": "2027-01-02T05:46:01.000Z",
-   "description": "The Latest: US and Israel have launched joint campaign against Iran&nbsp;&nbsp;WRAL",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "medium"
-  },
-  {
-   "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
-   "source": "AP News",
-   "pubDate": "2027-01-02T05:45:00.000Z",
-   "description": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew&nbsp;&nbsp;AP News",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
    "title": "US and Israel attack Iran, which immediately retaliates",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVC13V0toSHhCSDVqbWwzYktxQlVIclFncVJ4MDBCVE1oc1ItQ1kzT0g3d3pvbGsyNG9CWWxuUXB6NURSWlpremZoTkZocVZrMnRmOWVXT0NDb005TU1yazEyR2pUakVFRG91b1YxMTloZVJYQjJuYjVmU2F4V1Vla3VUTkE3UUtyc0NGZkZCVkJtLVRBdllXNGVHUU0yYTBETWx0TDBfb21Jelk?oc=5",
    "source": "Belga Share",
@@ -3959,6 +4324,17 @@
     "hormuz_redsea"
    ],
    "severity": "medium"
+  },
+  {
+   "title": "Iran claims it destroyed Israel’s Defence Ministry, hits US bases across Gulf as war widens",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGtodHlsYjhmUnJyVTNZeGFnY1JJSDcxRmc5V2Z0N2xsWXBtTHRZR3c0c2hjY04xYVlQVFFxc2x6NTQ4Uk8yRWR3OTV4Z044bGZaQi1HWXNrREZtLVFlMTkyc09IRlZfUWIwQ0NldWtXa0lYSmxPVVpsYVlQa09oZU5pQ2FDTFlHQ29Ga3pIZXZ6bXNEQndrV01hYXh1X1Q3VnZsdUFBd2ZWd2Z1WG9aWEI1YnhoUGw5T2R6Nzc0WlU?oc=5",
+   "source": "Open Magazine",
+   "pubDate": "2027-01-02T05:42:34.000Z",
+   "description": "Iran claims it destroyed Israel’s Defence Ministry, hits US bases across Gulf as war widens&nbsp;&nbsp;Open Magazine",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
   },
   {
    "title": "Trump also confirmed that the US forces attacking in Iran early Saturday local time had dropped the largest non-nuclear bomb in the American arsenal. The weapon is known as the GBU-43 Massive Ordnance Air Blast Bomb, or …",
@@ -4037,6 +4413,17 @@
    "categories": [
     "iran_israel",
     "market"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "US and Israel attack Iran again. IRGC hits back across region",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1cXlRRDlVZFhFWTNNSUtQNGlYMzUwenNSeW5HMkZKRkViLTh3VzhEZ0t4enEwX1VxWEFpdUtNV2wwdFkyNW8yZ3pXRk1hWXdjU3JENG05bGhpdjhNUkVtX0E3NHNoMGl1NDdrNENvMjQxQTYy?oc=5",
+   "source": "commonspace.eu",
+   "pubDate": "2027-01-02T05:30:30.000Z",
+   "description": "US and Israel attack Iran again. IRGC hits back across region&nbsp;&nbsp;commonspace.eu",
+   "categories": [
+    "iran_israel"
    ],
    "severity": "high"
   },
@@ -4281,6 +4668,18 @@
    "severity": "medium"
   },
   {
+   "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VVkVqUHVLYXVsZmtESllDLU80MlRuOGxHelR2RkdxRlVIZDNTZTZBem84dFc2d0xKMlRPZWw3NlhIWkdGTGNjNHh3RU1iNUJpakFHNUYzZDJXNzhsT1JDWGFsWkllSUxwNDFSWlhfWFk4aWZxUUFVM0l1R1ZRS0k?oc=5",
+   "source": "The New York Times",
+   "pubDate": "2027-01-02T05:00:05.000Z",
+   "description": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers&nbsp;&nbsp;The New York Times",
+   "categories": [
+    "iran_israel",
+    "hormuz_redsea"
+   ],
+   "severity": "high"
+  },
+  {
    "title": "Iran has upended oil markets for months with attacks on ships.",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VVkVqUHVLYXVsZmtESllDLU80MlRuOGxHelR2RkdxRlVIZDNTZTZBem84dFc2d0xKMlRPZWw3NlhIWkdGTGNjNHh3RU1iNUJpakFHNUYzZDJXNzhsT1JDWGFsWkllSUxwNDFSWlhfWFk4aWZxUUFVM0l1R1ZRS0k?oc=5",
    "source": "The New York Times",
@@ -4418,22 +4817,11 @@
    "severity": "medium"
   },
   {
-   "title": "US and Israel attack Iran again: What we know so far",
-   "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-   "source": "Al Jazeera",
-   "pubDate": "2027-01-02T04:35:53.000Z",
-   "description": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Here's where things stand as US and Israel attack Iran and Tehran responds",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbFY1OHdSUWNzVWk0d3Nfd1Z0OTRpSUZ2TlBFbS1nMFpSbGdDdU8tNUFDQXNPRzktSjR2UVBpOTJVd0owQUE5aHdyZC1WSEdmSDdQb2hORFRfeFdHM04tek9yMmwxT0NsYWxJd09QTEc1MVVTaHlfYzZMSTdiRUZrcUdSX20zc0dpQ2phNnRfQkNQV0VqQ2Y2emRvdVQ4a3VvU29yeWZERnJoY0lwNUhMS0FCdW4tcUFRWGtRclpwN0tNWHh6emRscE9qczgyRWhfY1JOR2JEaEotSVB5YXkzOHluOGlvZVQ0aUpsdFR2bWIxQ0k?oc=5",
-   "source": "Idaho Press",
-   "pubDate": "2027-01-02T04:35:46.000Z",
-   "description": "Here's where things stand as US and Israel attack Iran and Tehran responds&nbsp;&nbsp;Idaho Press",
+   "title": "Here’s where things stand as US and Israel attack Iran and Tehran responds",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+   "source": "AP News",
+   "pubDate": "2027-01-02T04:35:00.000Z",
+   "description": "Here’s where things stand as US and Israel attack Iran and Tehran responds&nbsp;&nbsp;AP News",
    "categories": [
     "iran_israel"
    ],
@@ -5104,6 +5492,17 @@
    "severity": "high"
   },
   {
+   "title": "US and Israel launch new joint strikes on Iran , Tehran fires missiles , and other Mideast news",
+   "link": "https://www.tribtoday.com/news/2027/01/us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
+   "source": "tribtoday.com",
+   "pubDate": "2027-01-02T03:00:00Z",
+   "description": "",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
    "title": "US , Israel launch new airstrikes against Iran as Tehran retaliates",
    "link": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran",
    "source": "tribune.com.pk",
@@ -5195,17 +5594,6 @@
    "severity": "high"
   },
   {
-   "title": "What we know about the latest US-Israel strikes against Iran",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2t2akpjV3c3RzQ3ekMwc2xkekp6ZHo3U2pCOTd0TjVxMHU4VEc2ZTVpa3g3Q1NPZklQSDBBazUxR29yYWlncm04aWRVWklNSXBvTG9reHhoNUR4VWs3UG01N25zS3lUWXVaSDlycGlMUXExSFRqTWhHaFhiUGdTNHQtdGVnckwyWGhhVXdoNlBBZUkxeUdKdGlIdktMVjEtLVE?oc=5",
-   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-   "pubDate": "2027-01-02T02:52:21.000Z",
-   "description": "What we know about the latest US-Israel strikes against Iran&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
    "title": "Korea mulls reviving fuel price cap scheme amid fresh US-Israeli strikes on Iran",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd25oUG9yNUdsLTducTlKcG8yRWUwMXJlM3RTOGpQcHZRWlV5X1J1R3hCVWRHSlNMV2hJdEJnamZkMjJTWWRWVVU1RmpyTmxQamw1MDdCV2Q4UGV0SEJBTGVWX0FiNUFiWjdFaXVWV0dWQTJDcmJhR21YOUlwRlJqcWtHSkQ3RkZwVzVNaE9uTmt6TF94anNfMHFRYnlfb0RhMjJpT01VYzFjaWE3dUtNbzBvcUZnVHc4U1dVYXFJb0Zmd9IBxwFBVV95cUxPRUJrVThKQ0RkNFdpMF9pLWJVMEp4TnpYMHRlVnE5bXZHdHlRTVZXM2pzY0E1MWtGLXFrNlBiOVJlZnFuQnFpMFB1OWYyV1JTci0wbnZwM2xHZkdVUENzXzltSjJNY2l6aDAxNFluRC1KWVgtR0xrb1VtZ3BZNjFsTF81N0xOdjM3RXlWY19fVk4yMWl1WkJFc090T2ExOXVWV0t0THpuSzFvM0VRXzMyNzFUMmpmYmtjaTEwTzBXYjdXRTVpTzNn?oc=5",
    "source": "The Korea Times",
@@ -5223,6 +5611,17 @@
    "source": "The Korea Times",
    "pubDate": "2027-01-02T02:52:04.000Z",
    "description": "Korea ready to mobilize all resources amid fresh US-Israeli strikes on Iran&nbsp;&nbsp;The Korea Times",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
+  },
+  {
+   "title": "What we know about the latest US-Israel strikes against Iran",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2t2akpjV3c3RzQ3ekMwc2xkekp6ZHo3U2pCOTd0TjVxMHU4VEc2ZTVpa3g3Q1NPZklQSDBBazUxR29yYWlncm04aWRVWklNSXBvTG9reHhoNUR4VWs3UG01N25zS3lUWXVaSDlycGlMUXExSFRqTWhHaFhiUGdTNHQtdGVnckwyWGhhVXdoNlBBZUkxeUdKdGlIdktMVjEtLVE?oc=5",
+   "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "pubDate": "2027-01-02T02:50:49.000Z",
+   "description": "What we know about the latest US-Israel strikes against Iran&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
    "categories": [
     "iran_israel"
    ],
@@ -5318,9 +5717,9 @@
    "severity": "high"
   },
   {
-   "title": "US - Israel Attack on Iran Targets Military Commanders , Missile Sites , Air Defence Systems – THISDAYLIVE",
-   "link": "https://www.thisdaylive.com/2027/01/02/us-israel-attack-on-iran-targets-military-commanders-missile-sites-air-defence-systems/",
-   "source": "thisdaylive.com",
+   "title": "Mixed Signals as US Military Activity Near Iran Raises Questions of Imminent Strike",
+   "link": "https://kenya-today.com/report-mixed-signals-as-us-military-activity-near-iran-raises-questions-of-imminent-strike-50162/",
+   "source": "kenya-today.com",
    "pubDate": "2027-01-02T02:45:00Z",
    "description": "",
    "categories": [
@@ -5329,9 +5728,9 @@
    "severity": "high"
   },
   {
-   "title": "Mixed Signals as US Military Activity Near Iran Raises Questions of Imminent Strike",
-   "link": "https://kenya-today.com/report-mixed-signals-as-us-military-activity-near-iran-raises-questions-of-imminent-strike-50162/",
-   "source": "kenya-today.com",
+   "title": "US - Israel Attack on Iran Targets Military Commanders , Missile Sites , Air Defence Systems – THISDAYLIVE",
+   "link": "https://www.thisdaylive.com/2027/01/02/us-israel-attack-on-iran-targets-military-commanders-missile-sites-air-defence-systems/",
+   "source": "thisdaylive.com",
    "pubDate": "2027-01-02T02:45:00Z",
    "description": "",
    "categories": [
@@ -5589,17 +5988,6 @@
    "severity": "high"
   },
   {
-   "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2VxekRuVjVfeW1NYTBONlVJTXJ6QWpBSExpZ2ZoSXU2aTYxVlhPaWxveUJpcWxYLTRYTjFLUjE1ZWxvQUtTWDFncEdLcGJWUExfall6RThlbTB0cGVCZ2cwSXBvZktTN3BHeEtTOU5BR2h0cWdZd0FHOURER0JEZUVudjNoVFNOSnc?oc=5",
-   "source": "The New York Times",
-   "pubDate": "2027-01-02T02:08:44.000Z",
-   "description": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran&nbsp;&nbsp;The New York Times",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
    "title": "3 Stocks Retail Investors Are Using To Hedge Oil Price Risk Now",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYWFlemM1NG92c2ppd3ZLR3FSUnlxNGpOVWlvZU1nNUtxeDdGaC1RLW54UEZGSzNHUWV3RnFCT2xiYms0U1lnWUYycDVyWHJXYk81T1d5TXNCR2NLWVpDNV8tS0h1NW9JNVFJSmgyQkhBeTB5cmpmRmJmYkpqTEh6Qm9Ldi1EeUhmX2hYYmJnR29GUDR5aEdRTlRqa3ZCWnBnaVlJ?oc=5",
    "source": "Yahoo Finance",
@@ -5788,17 +6176,6 @@
    "severity": "high"
   },
   {
-   "title": "US and Israel launch new joint strikes on Iran , Tehran fires missiles , and other Mideast news",
-   "link": "https://www.vindy.com/news/2027/01/us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
-   "source": "vindy.com",
-   "pubDate": "2027-01-02T01:45:00Z",
-   "description": "",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
    "title": "US and Israel Strike Iranian Commanders , Missile Sites , Air Defenses",
    "link": "https://www.businessinsider.com/us-and-israel-strike-iranian-commanders-missile-sites-air-defenses-2027-1",
    "source": "businessinsider.com",
@@ -5898,6 +6275,17 @@
     "supply_other"
    ],
    "severity": "medium"
+  },
+  {
+   "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2VxekRuVjVfeW1NYTBONlVJTXJ6QWpBSExpZ2ZoSXU2aTYxVlhPaWxveUJpcWxYLTRYTjFLUjE1ZWxvQUtTWDFncEdLcGJWUExfall6RThlbTB0cGVCZ2cwSXBvZktTN3BHeEtTOU5BR2h0cWdZd0FHOURER0JEZUVudjNoVFNOSnc?oc=5",
+   "source": "The New York Times",
+   "pubDate": "2027-01-02T01:39:43.000Z",
+   "description": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran&nbsp;&nbsp;The New York Times",
+   "categories": [
+    "iran_israel"
+   ],
+   "severity": "high"
   },
   {
    "title": "Iran says 7 oil tankers hit mines, caught fire in Strait of Hormuz",
@@ -6285,427 +6673,42 @@
     "iran_israel"
    ],
    "severity": "high"
-  },
-  {
-   "title": "Earlier tonight, massive salvo of Iranian missiles",
-   "link": "https://t.me/warmonitors/47338",
-   "source": "War Monitor",
-   "pubDate": "2027-01-02T01:04:02.000Z",
-   "description": "Earlier tonight, massive salvo of Iranian missiles",
-   "social": "telegram",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "US and Israel launch joint military operation against Iran",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTnRrT2txQnV0dUJPUW5Mb1d6eUhPNWk0b1ZUc2FONEJmTE9nVWNNbEJpeHBIWVRlekdiZTNaLUV4MjlpMVl6dUxzbmdDVHR1QjdrS042QkZtMUcxUEpNdkpGZWVvbVdMa3FnZlFuU2NQUDR6VlZBamhuUDNpRG1velZWcGlPbThtd3lacXNQUXk5Y3NKdFFjc25LaE1qMmszeVNJQmJCb0U3WmsxbGFScG5BNWFCcVRONnB3S3EyenE?oc=5",
-   "source": "Euronews.com",
-   "pubDate": "2027-01-02T01:03:24.000Z",
-   "description": "US and Israel launch joint military operation against Iran&nbsp;&nbsp;Euronews.com",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "medium"
-  },
-  {
-   "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONkxQdzlJQ2hTZ2JrbXR5YU0wYnh3MU9xUUc2RHU3MDN5ZTRWVjV6STBsdXQxNVRhRHRLUnRCMVZOM1JtcUUyeW55eU12aElSY3JxaG9pbUE1RmltWjFudzBoNUpDNWpWbHVrWDhqdWNJWmJ3LVdDWXB4dkNXeWRBQ2pMQUdwQzlMVVFpVm94VXFRNHgxUmkwcHh0aEFHVk03d1pqNHZtVE9VMi1oSnNZOWREZE9pNGUz?oc=5",
-   "source": "Arab News",
-   "pubDate": "2027-01-02T01:01:15.000Z",
-   "description": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change&nbsp;&nbsp;Arab News",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "RAW: US/ISRAEL STRIKE IRAN- SIRENS IN TEL AVIV",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTXVVZEZWUFBmWUtUa0xfRkxJOU9jbTFQN2xnNDR2OFNkWFRWdFF5VmNrRE9PWm90NHhmN2lfUWs2UTlhNTNzdXVpb1pIbm90Z2dKY1ZmYm5GbldZclpuczNDMHdTR2RfMnR4M1hGTDBBOWpLNDRPU3plcXlpWkdLU2c1WFk2bjBVUmNzcnVndXRZY3Nna0RaeWxPNXJQTzl6Ym43Ui05MTBUT3BmZm9PTVNVaHdxU25vaFJ1NVh4VVdWbEowblBrbWxQeEQyZXdCdHY1TA?oc=5",
-   "source": "Local 3 News",
-   "pubDate": "2027-01-02T01:00:25.000Z",
-   "description": "RAW: US/ISRAEL STRIKE IRAN- SIRENS IN TEL AVIV&nbsp;&nbsp;Local 3 News",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-   "link": "https://bsky.app/profile/aljazeera.com/post/3n63j5jrfyb2k",
-   "source": "Al Jazeera",
-   "pubDate": "2027-01-02T01:00:05.796Z",
-   "description": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-   "social": "bluesky",
-   "categories": [
-    "russia_ukraine"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "US and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran's nuclear program. \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" US President Donald Trump announced in a social media post. READ: https://www.gmanetwork.com/news/topstories/world/1014348/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/story/",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM2NQX1FCZ2xwcmFyeE0tWFN2SXhlcUpQcGV2eVlmc01ETl8yQlk4eVVIOHV5My1BSDl2SVRZOGhZTGtmYTVRcHR3aVFtdF9MT2loRXZWYkZHSldlZndXUXdxdlhXLVctcjUwWkpPc1RUdnJCWlBpaFFRdjl3TE5RRnUzVGtnMnRTQmlyN3RJNFRmZ2xYVlo1eVhiRENtUnNwa0tfSE9XU2xpcDhYM0RUVjNVcDVCM1p1b0s1VmlGLTdWREZtOW9fdG1rd3k5MXFwcGxDVA?oc=5",
-   "source": "Facebook",
-   "pubDate": "2027-01-02T01:00:01.000Z",
-   "description": "US and Israel struck targets in Iran on Friday in a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran's nuclear program. \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes",
-   "categories": [
-    "iran_israel",
-    "hormuz_redsea"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Incoming congressional leaders respond as U.S. and Israel launch major strikes against Iran",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aNkM0NGV0aGJxc21iUzBKdmJSSTFGSlJWd01OdE5mbDV5OEQzTkIxMlFrVjNOYkhFdFBzV0hRWHBrVzFvYk5HakwwTUJxcDJnc21MbFdabU9MZ2ZXYkhHU3VndzFfQ1EtYzZKck9Yam9qak9aNWc?oc=5",
-   "source": "KCRA",
-   "pubDate": "2027-01-02T00:59:51.000Z",
-   "description": "Incoming congressional leaders respond as U.S. and Israel launch major strikes against Iran&nbsp;&nbsp;KCRA",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Iran's Revolutionary Guard: We carried out the first wave of missile and drone strikes",
-   "link": "https://t.me/warmonitors/47337",
-   "source": "War Monitor",
-   "pubDate": "2027-01-02T00:59:02.000Z",
-   "description": "Iran's Revolutionary Guard: We carried out the first wave of missile and drone strikes",
-   "social": "telegram",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Israel’s Eisenkot says Iran increased efforts to acquire nuclear and weapons of mass destruction, necessitating strikes",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb1V4UmVRUkU0YWtCYjZ0ZG0yQmZtOEFjVFRLdGNrb1dPdU4tdGVVa2JKNlNjQlhWWDRBdUNEX2NydU5iRUZfSmhQOEVLdDRjcXpJNHJ2YnpaenNMOFkyM29jRFZPdU5aaFcyZFVxbENwb01CZkV0RTJUVzdLWGZTaDNiU3BOY21UQS1ZWDVhRzdzLWNFeVk1QnJsa1BLTFV2N1hYemNQZ1Y2OEQyQkd6UGI2QjZuX3c0eFRqR05JSnFxaFRPYXg2X2dGRUZ5dV96UWlJODdXRHRJM3ItTHVfNm5faW9OVzQ?oc=5",
-   "source": "KOB 4",
-   "pubDate": "2027-01-02T00:57:10.000Z",
-   "description": "Israel’s Eisenkot says Iran increased efforts to acquire nuclear and weapons of mass destruction, necessitating strikes&nbsp;&nbsp;KOB 4",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Israel, US launch Operation True Alliance against Iran",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZ0JqNWlkYlZsUHVwSS15Nm1UUTRaOHpENlhxNnNRV05TRWVwLTdkZlhuTUlweXFyY3AzdjlmM3RyMkxjcExkU3dlRUJHTVk1OG9rS0dIZXNhLTJQYzhhWThaVl9JTGQzSGZORlFn?oc=5",
-   "source": "The Jerusalem Post",
-   "pubDate": "2027-01-02T00:56:54.000Z",
-   "description": "Israel, US launch Operation True Alliance against Iran&nbsp;&nbsp;The Jerusalem Post",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "medium"
-  },
-  {
-   "title": "BREAKING: U.S., Israel Strike Iran, Apparently Target Khamenei",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXJsai04MlROYlJ6bzFzSkxVcVIxVjQ4NnNjdXNxb3VmV3paUXFrZkhjV3k2a05UbGhkTXNGQ0VMdnlDWDVqTVd1UTFxZWhOTS1pRmRSTGhYRUYxYWMzdDFfQ04tTF9hMTVIYVpqbzdYRHlZNXlWUkRNdGZORDlyR044ZnNnc3FSM3ZUNmZZWlJqMGx6X1FsYTBuNDFZNUJp?oc=5",
-   "source": "The American Conservative",
-   "pubDate": "2027-01-02T00:56:00.000Z",
-   "description": "BREAKING: U.S., Israel Strike Iran, Apparently Target Khamenei&nbsp;&nbsp;The American Conservative",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Trump Orders New Round of Airstrikes on Iran; Brent Crude Jumps More Than 5% in After-Hours Trading",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GcW11ZnZfSzN3VGlKV2ZZZmJGMjlBVndFY0ZiZDNvVGdjZUJobEJtV2pwZEFobWZVbHk4WWxLcnhCc0tQOVV3ampxaGNvZi1MQjVFQkNfN2hTeTRlT0lpT0VDbTkzbkdPWm9IQUpYOU44VnFZdXc?oc=5",
-   "source": "BigGo Finance",
-   "pubDate": "2027-01-02T00:55:00.000Z",
-   "description": "Trump Orders New Round of Airstrikes on Iran; Brent Crude Jumps More Than 5% in After-Hours Trading&nbsp;&nbsp;BigGo Finance",
-   "categories": [
-    "iran_israel",
-    "market"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Iran's Revolutionary Guard: The enemy targeted various regions of the country and failed to achieve its malicious goals.",
-   "link": "https://t.me/warmonitors/47335",
-   "source": "War Monitor",
-   "pubDate": "2027-01-02T00:54:01.000Z",
-   "description": "Iran's Revolutionary Guard: The enemy targeted various regions of the country and failed to achieve its malicious goals.",
-   "social": "telegram",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "medium"
-  },
-  {
-   "title": "US Central Command: Iranian civilians should stay inside their homes and away from Revolutionary Guard elements.",
-   "link": "https://t.me/warmonitors/47332",
-   "source": "War Monitor",
-   "pubDate": "2027-01-02T00:54:01.000Z",
-   "description": "US Central Command: Iranian civilians should stay inside their homes and away from Revolutionary Guard elements.",
-   "social": "telegram",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "medium"
-  },
-  {
-   "title": "Israeli media: 40 people injured while heading to shelters in Israel",
-   "link": "https://t.me/warmonitors/47333",
-   "source": "War Monitor",
-   "pubDate": "2027-01-02T00:54:01.000Z",
-   "description": "Israeli media: 40 people injured while heading to shelters in Israel",
-   "social": "telegram",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "medium"
-  },
-  {
-   "title": "Iranian media: Explosions heard west of the capital Tehran",
-   "link": "https://t.me/warmonitors/47331",
-   "source": "War Monitor",
-   "pubDate": "2027-01-02T00:49:01.000Z",
-   "description": "Iranian media: Explosions heard west of the capital Tehran",
-   "social": "telegram",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "US strikes Iran: President Donald Trump says United States, Israel have launched new joint strikes against Iran on New Year's Day",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLUNwUDRVN0RoTWFUeHVfcHF2YjFkS21faV9RY3F3Y3JGZ1FhTDBMNVZnV255RURSa0tqU1UzSEZOLVZDQnZpVEMxUWpxaVpBb0V2RWt4dmlBRlQ2b1l3VzRwV2xuMlRVRUhsU25jOTAxTi04TGh3N1M4VEh4MTRVSHhiWjB0RnBVdjZQZHFfUjdQbzZGaWp6bTV6M0R5X21FM2VpdHI0Rk9tWVdNQzBqcjBsRTB6SVVyRTV6djRfS2U4YlXSAcgBQVVfeXFMTXFSdzFKalRDU01QVHgxcm1nQXY0a2ZkZURvSDk1SXNlM0VOdHVadlllNl9tbGVxeGM3ZTJ6RWIzRDd6MzRRaUItcElyRlFYMTJ5OW54eXVyd0E2aGhNQnA4WHhQTzJsU09ON1JYUDRiU1BNWnVobUI2TzJEcHp0OXZyeV9WWndIRnFhSE5PNURIRGYwQ0MtM25sMUpaeXRBNzRZTndmNUlZajhrZGpSTnFoS2tJNDNNTmNYa0hyWVJlN1pJeVB3Nm8?oc=5",
-   "source": "ABC7 Los Angeles",
-   "pubDate": "2027-01-02T00:46:24.000Z",
-   "description": "US strikes Iran: President Donald Trump says United States, Israel have launched new joint strikes against Iran on New Year's Day&nbsp;&nbsp;ABC7 Los Angeles",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "This Cancer Must Be Eradicated : Trump Confirms Massive US Strikes On Iran",
-   "link": "https://www.zerohedge.com/geopolitical/iran-hosts-6-nation-summit-bypass-us-economic-siege-more-tankers-burn-hormuz",
-   "source": "zerohedge.com",
-   "pubDate": "2027-01-02T00:45:00Z",
-   "description": "",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "U . S . and Israel launch strikes on Iran , Trump says",
-   "link": "https://www.ckom.com/2027/01/01/u-s-and-israel-launch-strikes-on-iran-trump-says/",
-   "source": "ckom.com",
-   "pubDate": "2027-01-02T00:45:00Z",
-   "description": "",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "The Latest : US and Israel have launched joint campaign against Iran – Winnipeg Free Press",
-   "link": "https://www.winnipegfreepress.com/world/2027/01/01/the-latest-us-and-israel-have-launched-joint-campaign-against-iran",
-   "source": "winnipegfreepress.com",
-   "pubDate": "2027-01-02T00:45:00Z",
-   "description": "",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "medium"
-  },
-  {
-   "title": "Trump announces U . S ., Israel launch new strikes against Iran",
-   "link": "https://www.newson6.com/tulsa-oklahoma-news/explosions-reported-across-iran-as-u-s-iran-tensions-escalate",
-   "source": "newson6.com",
-   "pubDate": "2027-01-02T00:45:00Z",
-   "description": "",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Trump confirms attack on Iran to the  likes of which has rarely been seen",
-   "link": "https://www.turnto23.com/world/middle-east/iran-reports-widespread-explosions-in-apparent-new-wave-of-strikes",
-   "source": "turnto23.com",
-   "pubDate": "2027-01-02T00:45:00Z",
-   "description": "",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Trump says US and Israel have launched joint campaign against Iran",
-   "link": "https://www.kiro7.com/news/politics/iranian-state-media/G6NLAVJMVUZ2ZOKKH2WUG3HUNM/",
-   "source": "kiro7.com",
-   "pubDate": "2027-01-02T00:45:00Z",
-   "description": "",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "medium"
-  },
-  {
-   "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13dUVfYmowMmY3bmludW9kWXlVeXZ3cXI3czJra1l0a0pMb0NPelF5Wl9CLUwxY1FidGxmU01XeGZnNHlub0haQ1VjMEo3YXkxU3k0TjVrOXNBbUx2aVhsRG5KVTVqbjJ0RWtIUmNtekpydw?oc=5",
-   "source": "The Intercept",
-   "pubDate": "2027-01-02T00:43:35.000Z",
-   "description": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”&nbsp;&nbsp;The Intercept",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "US, Israel Launch Joint Attack on Iran, Which Launched Missiles at Israel in Retaliation",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1Z3QmNUQkk1NXhFYThneEZoazBWekFzMDF0ZGhJX0gwc3p2UWJydmUwNlBWdUNZTkJFMVhUZVdrVTliakdrSUtsWElwQnUxVUFjYWZISVM2b2lOV3pUSFQ2NFRIOFlHdmtlNXdxWHl6R2RGWS10b0RjMGdmWGlNT2tfT2kwa05oMnIxWXhTSjllU19ySlBjWDRuNGctcUhpMElWeXJNZC1oU0F3QTN5enZleE5RQ2lkVnFLMQ?oc=5",
-   "source": "Washington Jewish Week",
-   "pubDate": "2027-01-02T00:43:24.000Z",
-   "description": "US, Israel Launch Joint Attack on Iran, Which Launched Missiles at Israel in Retaliation&nbsp;&nbsp;Washington Jewish Week",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbmpYZXROWHRYOENsbjc3TXhaQjk2ZmZFd1Z4NUtYd2FvS1U2bzFlT3Y1RTlqT1VHY1FYTGV0OVpMc1AzNjNlU013UW1FcGhjMmd5a052TUpkeGJSWXQxdEI3UWlWak5ZVzh1UkdpRnR4UWFoUGUzTQ?oc=5",
-   "source": "Axios",
-   "pubDate": "2027-01-02T00:42:58.000Z",
-   "description": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say&nbsp;&nbsp;Axios",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "medium"
-  },
-  {
-   "title": "Israel anticipating retaliatory attack from Iran",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWZOVzJ6c1ZnRkE0SlZJci11XzRQdGxIOWJqM0RvSDFXUU9pTkR2dkZ1NjFqZEM1V2RTUEVqbklhWTBzbW9NUjE5ajdvWEZuX0FmR3g5bE9RNGpoUmt2eVVNWmdkX0NLYmo4eFJnODVVTkdTVlMxaGtaeDR2NHdRTkgtUWx3dElXejlPYm1GSmsyYVdjQjRzZnFQbklGMFU?oc=5",
-   "source": "NBC News",
-   "pubDate": "2027-01-02T00:41:56.000Z",
-   "description": "Israel anticipating retaliatory attack from Iran&nbsp;&nbsp;NBC News",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027.",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5",
-   "source": "Barron's",
-   "pubDate": "2027-01-02T00:38:00.000Z",
-   "description": "The Iran War Reignites. Markets Face a Rocky Start to 2027.&nbsp;&nbsp;Barron's",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "US and Israel carry out fresh strikes against Iranian commanders, missile sites, and air defenses",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGxMTmNLQW5laFR0MFRKc3A5SkNuNG41VXVlWkFYX0lZZDY3Ti0zVG9HOUNtaVd1YXJVVzFQNXVyT0tkbmxUZnBEZDBIcm9EQ2tDQlVDQjFsdFVUZWtVaGI0WFlfaUxPMHNLamV0VDJQM0pHdENlelh5ZXJobUVGT3k5dkpIdElWNE9mdWlKdUVESUh0YTRGd0FDXzJ6U2xBUjl4a2JVUHM?oc=5",
-   "source": "Business Insider",
-   "pubDate": "2027-01-02T00:37:00.000Z",
-   "description": "US and Israel carry out fresh strikes against Iranian commanders, missile sites, and air defenses&nbsp;&nbsp;Business Insider",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Some 30 ballistic missiles fired by Iran at Israel so far",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLW02VGtLUjJNVjVpXzNzUEtOMnBHdHYyQlZtRWFfZ2gwZkdEMURCemRuVElxU0dob0RDMy03UmctazdaTk1NZDFlU29UcWJpblBJa1k5Sml5eUlfYVd5Z3VMSjFJVEtQNWw0RnN1NFFJOGhwc0VEcTlVQnc1RDNlMkpJaUlWczltejJKekZpX2F2WEhVc0ZqaWVpYUZmOVBXVDk1bER3?oc=5",
-   "source": "The Times of Israel",
-   "pubDate": "2027-01-02T00:36:39.000Z",
-   "description": "Some 30 ballistic missiles fired by Iran at Israel so far&nbsp;&nbsp;The Times of Israel",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Eisenkot: Operation aims at inflicting 'significant, long-term damage' on Iran’s 'accelerated' nuclear and military efforts",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmJDUEl4TkY3eDhHeEFOdV9OSkVkZmwtX0FpRU5DdzFRZ1h3anl4VXZsVHJDN2tNOFdSMUhWdXB1YzhfOTFzUjY2dUVIYU5DemRpNDZDcFNYbTB2bURjeEdyZ19vNVBEZ0UxUld2Nm9jdGtQaEZ5eWYxY296OXl3d3c3T0U3X2wyTFpPOG5namxRZ0oxT2dMM2p5MVdKaEN4bnJWR3V0N2k5dzdtX01lNHVGdzRDa0Qyd2RndDhhb1cwUUVlVFFBQWpKWjhKSmJwMUZuRHZxV1p3WUd4UVVWOVZ4eEN4YlRFOE1BVTJzc296a0Ju?oc=5",
-   "source": "The Times of Israel",
-   "pubDate": "2027-01-02T00:31:39.000Z",
-   "description": "Eisenkot: Operation aims at inflicting 'significant, long-term damage' on Iran’s 'accelerated' nuclear and military efforts&nbsp;&nbsp;The Times of Israel",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Gadi Eisenkot Says ‘The Time Has Come’ in Address on Iran Strikes",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkhmYkV0dWNRaE5wZTdNeUtxMTFFeUw2dXNkSzU2N3RUVkpqQXQtWGZhWlNNd2c2ZGozdkpzeUJteUhYNW14eEpaZWZPal8tazlzZWptc3JQN0NqUW9CZzVJcS16S0xNS18wT3ZpZ0h6a0t6RDBKQWc0bWV0c0U0WVp5WmdaY2d3dXdmcGhsd3pUUVhpRzVtaGNlWGUyLU5IQ1JLYXhCSnZ5elR3TGw4eg?oc=5",
-   "source": "ClashReport",
-   "pubDate": "2027-01-02T00:31:00.000Z",
-   "description": "Gadi Eisenkot Says ‘The Time Has Come’ in Address on Iran Strikes&nbsp;&nbsp;ClashReport",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
-   "link": "https://bsky.app/profile/aljazeera.com/post/3n63hhurfgj25",
-   "source": "Al Jazeera",
-   "pubDate": "2027-01-02T00:30:05.513Z",
-   "description": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran. US, Israel launch fresh air strikes on Iran as blasts rock several cities The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehr",
-   "social": "bluesky",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
-  },
-  {
-   "title": "Fox News: Trump is monitoring the strikes against Iran with his national security team from Mar-a-Lago.",
-   "link": "https://t.me/warmonitors/47325",
-   "source": "War Monitor",
-   "pubDate": "2027-01-02T00:29:01.000Z",
-   "description": "Fox News: Trump is monitoring the strikes against Iran with his national security team from Mar-a-Lago.",
-   "social": "telegram",
-   "categories": [
-    "iran_israel"
-   ],
-   "severity": "high"
   }
  ],
  "regions": [
   {
    "id": "iran_israel",
    "label": "Iran – Israel",
-   "count24h": 353,
-   "high24h": 307,
+   "count24h": 349,
+   "high24h": 305,
    "level": "kritisch"
   },
   {
    "id": "hormuz_redsea",
    "label": "Hormus & Rotes Meer",
-   "count24h": 51,
-   "high24h": 44,
+   "count24h": 58,
+   "high24h": 49,
    "level": "angespannt"
   },
   {
    "id": "russia_ukraine",
    "label": "Russland – Ukraine",
-   "count24h": 7,
+   "count24h": 8,
    "high24h": 3,
    "level": "erhöht"
   },
   {
    "id": "opec",
    "label": "OPEC+",
-   "count24h": 10,
-   "high24h": 7,
+   "count24h": 12,
+   "high24h": 8,
    "level": "erhöht"
   },
   {
    "id": "usa_policy",
    "label": "USA & Sanktionen",
-   "count24h": 6,
-   "high24h": 2,
+   "count24h": 8,
+   "high24h": 3,
    "level": "erhöht"
   },
   {
@@ -6718,6 +6721,11 @@
  ],
  "sources": [
   {
+   "name": "The Guardian",
+   "kind": "rss",
+   "items": 0
+  },
+  {
    "name": "Al Jazeera",
    "kind": "rss",
    "items": 25
@@ -6725,12 +6733,7 @@
   {
    "name": "BBC",
    "kind": "rss",
-   "items": 33
-  },
-  {
-   "name": "The Guardian",
-   "kind": "rss",
-   "items": 0
+   "items": 34
   },
   {
    "name": "OilPrice.com",
@@ -6738,12 +6741,22 @@
    "items": 15
   },
   {
-   "name": "@apnews.com",
+   "name": "@javierblas.bsky.social",
+   "kind": "bluesky",
+   "items": 38
+  },
+  {
+   "name": "@osinttechnical.bsky.social",
+   "kind": "bluesky",
+   "items": 39
+  },
+  {
+   "name": "@bnonews.com",
    "kind": "bluesky",
    "items": 40
   },
   {
-   "name": "@aljazeera.com",
+   "name": "@apnews.com",
    "kind": "bluesky",
    "items": 40
   },
@@ -6758,34 +6771,9 @@
    "items": 40
   },
   {
-   "name": "@osinttechnical.bsky.social",
-   "kind": "bluesky",
-   "items": 39
-  },
-  {
-   "name": "@bnonews.com",
-   "kind": "bluesky",
-   "items": 40
-  },
-  {
-   "name": "@javierblas.bsky.social",
-   "kind": "bluesky",
-   "items": 38
-  },
-  {
    "name": "Google News #4",
    "kind": "rss",
    "items": 69
-  },
-  {
-   "name": "t.me/FaytuksNews",
-   "kind": "telegram",
-   "items": 8
-  },
-  {
-   "name": "t.me/spectatorindex",
-   "kind": "telegram",
-   "items": 20
   },
   {
    "name": "Google News #1",
@@ -6793,29 +6781,19 @@
    "items": 100
   },
   {
-   "name": "t.me/insiderpaper",
+   "name": "t.me/FaytuksNews",
+   "kind": "telegram",
+   "items": 8
+  },
+  {
+   "name": "Google News #2",
+   "kind": "rss",
+   "items": 100
+  },
+  {
+   "name": "t.me/spectatorindex",
    "kind": "telegram",
    "items": 20
-  },
-  {
-   "name": "t.me/warmonitors",
-   "kind": "telegram",
-   "items": 19
-  },
-  {
-   "name": "t.me/AuroraIntel",
-   "kind": "telegram",
-   "items": 16
-  },
-  {
-   "name": "t.me/IranIntl_En",
-   "kind": "telegram",
-   "items": 13
-  },
-  {
-   "name": "t.me/bnonews",
-   "kind": "telegram",
-   "items": 19
   },
   {
    "name": "Google News #3",
@@ -6823,9 +6801,34 @@
    "items": 100
   },
   {
-   "name": "Google News #2",
-   "kind": "rss",
-   "items": 100
+   "name": "t.me/AuroraIntel",
+   "kind": "telegram",
+   "items": 16
+  },
+  {
+   "name": "t.me/warmonitors",
+   "kind": "telegram",
+   "items": 19
+  },
+  {
+   "name": "t.me/insiderpaper",
+   "kind": "telegram",
+   "items": 20
+  },
+  {
+   "name": "t.me/bnonews",
+   "kind": "telegram",
+   "items": 19
+  },
+  {
+   "name": "t.me/IranIntl_En",
+   "kind": "telegram",
+   "items": 13
+  },
+  {
+   "name": "@aljazeera.com",
+   "kind": "bluesky",
+   "items": 40
   },
   {
    "name": "GDELT",
